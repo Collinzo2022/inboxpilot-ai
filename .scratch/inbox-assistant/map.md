@@ -30,10 +30,11 @@ Agreed while charting (standing constraints, not reopened by tickets):
 - [AI provider facts](issues/01-ai-provider-facts.md): Anthropic, OpenAI and Google all fit the budget; the Gemini free tier is ruled out for real email.
 - [Gmail access facts](issues/02-gmail-access-facts.md): free read-only access works through Personal mode; a Google rule from 1 February 2027 may require its MCP server instead of the REST API.
 - [Category rules](issues/03-category-rules.md): one of six categories per email, by main purpose; ties go to the category that would hurt most to miss.
+- [Job details to extract](issues/05-job-details.md): a short list of details with six statuses; missing details stay blank, and uncertain links between emails are shown as possible matches.
 
 ## Not yet specified
 
-- What happens when the AI is unsure, wrong, or returns something unusable, and whether Collins can correct it.
+- What happens when the AI is unsure, wrong, or returns something unusable, and whether Collins can correct it, including confirming a possible match.
 - How to defend against emails containing instructions aimed at the AI.
 - How the public demo is hosted and shown without exposing real email.
 - The build order: which slice comes first, and what counts as done for each.
@@ -45,3 +46,4 @@ Agreed while charting (standing constraints, not reopened by tickets):
 - Changing the mailbox (labels, drafts, deleting): v1 is read-only.
 - Other people connecting their Gmail: brings Google approval and privacy duties.
 - Subscription renewal dates and prices: v1 only sorts subscriptions; extraction comes next.
+- Extracting the individual jobs from job alerts, or matching them to skills: a version 2 idea.

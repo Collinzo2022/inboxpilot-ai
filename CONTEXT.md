@@ -29,3 +29,17 @@ _Avoid_: Mailing list, digest
 **Other**:
 Any email that fits no other category, including adverts, one-off purchase receipts, security codes, and personal emails.
 _Avoid_: Misc, uncategorised
+
+### Tracking
+
+**Application**:
+One role at one company that the job seeker is pursuing, together with every email about it.
+_Avoid_: Job, submission, lead
+
+**Status**:
+How far an application has got: in discussion, applied, assessment, interview, offer, or rejected.
+_Avoid_: Stage, state
+
+**Possible match**:
+Two applications that may be the same one, kept separate because the emails don't make it certain.
+_Avoid_: Duplicate
