@@ -23,7 +23,7 @@ Agreed while charting (standing constraints, not reopened by tickets):
 - Total running cost: at most $10 a month.
 - Results appear in a simple web dashboard. Runs are started by hand.
 - Gmail access is read-only.
-- Collins writes the Python and AI parts with hints and review; the agent helps more with setup and the dashboard.
+- Collins writes the Python and AI parts.
 
 ## Decisions so far
 
