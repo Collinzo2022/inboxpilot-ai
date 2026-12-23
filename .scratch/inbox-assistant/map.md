@@ -1,4 +1,4 @@
-# Map: Job-Search Inbox Assistant v1
+# Map: InboxPilot AI v1
 
 Label: wayfinder:map
 

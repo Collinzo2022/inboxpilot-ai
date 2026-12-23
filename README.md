@@ -1,4 +1,4 @@
-# Job-Search Inbox Assistant
+# InboxPilot AI
 
 An AI tool that will read a job seeker's Gmail (read-only), sort each email into one of six categories, and pull out the details that matter from job emails.
 

@@ -1,4 +1,4 @@
-# Job-Search Inbox Assistant
+# InboxPilot AI
 
 Sorts one job seeker's mailbox into categories and pulls out the details of job-related emails.
 

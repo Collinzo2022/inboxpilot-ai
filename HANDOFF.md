@@ -1,4 +1,4 @@
-# Handoff
+# InboxPilot AI: handoff
 
 Updated 2026-12-23. Read this first, then the [planning map](.scratch/inbox-assistant/map.md), which holds the goal, constraints, and decisions.
 
