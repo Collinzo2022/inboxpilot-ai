@@ -1,16 +1,16 @@
 # InboxPilot AI: handoff
 
-Updated 2026-12-23. Read this first, then the [planning map](.scratch/inbox-assistant/map.md), which holds the goal, constraints, and decisions.
+Updated 2026-12-24. Read this first, then the [planning map](.scratch/inbox-assistant/map.md), which holds the goal, constraints, and decisions.
 
 ## Where we are
 
-Planning only; no application code exists. Four decisions are resolved: "AI provider facts", "Gmail access facts", "Category rules", and "Job details to extract". Seven remain.
+Planning only; no application code exists. Five decisions are resolved: "AI provider facts", "Gmail access facts", "Category rules", "Job details to extract", and "Recruiter follow-up". Six remain.
 
 ## Next step
 
-Resolve [Recruiter follow-up](.scratch/inbox-assistant/issues/11-recruiter-follow-up.md), starting with research into LinkedIn's current rules. It unblocks the dashboard decision.
+Resolve [Choose the AI provider and model](.scratch/inbox-assistant/issues/04-choose-ai-provider.md). The provider research is already done.
 
-Also ready: "Choose the AI provider and model", "Accuracy measurement and target", and "Choose the Gmail connection".
+Also ready: "Accuracy measurement and target", "Choose the Gmail connection", and "Dashboard shape".
 
 ## Working agreements
 
@@ -21,7 +21,7 @@ Also ready: "Choose the AI provider and model", "Accuracy measurement and target
 ## Watch out for
 
 - A Google rule from 1 February 2027 may affect the Gmail connection and bars using Gmail data to build evaluation datasets. Whether it covers this tool is unverified; see the [Gmail findings](.scratch/inbox-assistant/research/gmail-access-facts.md).
-- LinkedIn's rules on automated messaging have not been researched yet.
+- LinkedIn bans automated messaging and restricts deep links, so the dashboard must not link to LinkedIn; see the [LinkedIn findings](.scratch/inbox-assistant/research/linkedin-rules.md).
 - This repository is public. Never commit real emails, credentials, or tokens.
 
 ## Tracker
@@ -30,8 +30,7 @@ Tickets are local Markdown files in `.scratch/inbox-assistant/issues/`, not GitH
 
 ## Suggested skills
 
-- `wayfinder`: run it with "recruiter follow-up" to continue
+- `wayfinder`: run it with "choose the AI provider" to continue
 - `grilling` and `domain-modeling`: used within each decision
-- `research`: for LinkedIn's current rules
 - `prototype`: for the dashboard decision
 - `to-spec`: once every decision is resolved

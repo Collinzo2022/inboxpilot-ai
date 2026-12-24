@@ -31,6 +31,7 @@ Agreed while charting (standing constraints, not reopened by tickets):
 - [Gmail access facts](issues/02-gmail-access-facts.md): free read-only access works through Personal mode; a Google rule from 1 February 2027 may require its MCP server instead of the REST API.
 - [Category rules](issues/03-category-rules.md): one of six categories per email, by main purpose; ties go to the category that would hurt most to miss.
 - [Job details to extract](issues/05-job-details.md): a short list of details with six statuses; missing details stay blank, and uncertain links between emails are shown as possible matches.
+- [Recruiter follow-up](issues/11-recruiter-follow-up.md): show the recruiter's details, a link to the original email, and a copy button for searching LinkedIn by hand; Collins writes every message.
 
 ## Not yet specified
 
@@ -47,3 +48,4 @@ Agreed while charting (standing constraints, not reopened by tickets):
 - Other people connecting their Gmail: brings Google approval and privacy duties.
 - Subscription renewal dates and prices: v1 only sorts subscriptions; extraction comes next.
 - Extracting the individual jobs from job alerts, or matching them to skills: a version 2 idea.
+- AI-suggested messages to recruiters: a second AI feature needing its own quality checks; a version 2 idea.
