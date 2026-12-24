@@ -4,13 +4,13 @@ Updated 2026-12-24. Read this first, then the [planning map](.scratch/inbox-assi
 
 ## Where we are
 
-Planning only; no application code exists. Six decisions are resolved: "AI provider facts", "Gmail access facts", "Category rules", "Job details to extract", "Recruiter follow-up", and "Choose the AI provider and model". Five remain.
+Planning only; no application code exists. Seven decisions are resolved: "AI provider facts", "Gmail access facts", "Category rules", "Job details to extract", "Recruiter follow-up", "Choose the AI provider and model", and "Accuracy measurement and target". Four remain.
 
 ## Next step
 
-Resolve [Accuracy measurement and target](.scratch/inbox-assistant/issues/06-accuracy-target.md). Settle first whether the test emails are real or made up, given the Google rule below.
+Resolve [Choose the Gmail connection](.scratch/inbox-assistant/issues/07-gmail-connection.md). "What is stored, and where" waits on it.
 
-Also ready: "Choose the Gmail connection" and "Dashboard shape".
+Also ready: "Dashboard shape".
 
 ## Working agreements
 
@@ -30,7 +30,7 @@ Tickets are local Markdown files in `.scratch/inbox-assistant/issues/`, not GitH
 
 ## Suggested skills
 
-- `wayfinder`: run it with "accuracy target" to continue
+- `wayfinder`: run it with "Gmail connection" to continue
 - `grilling` and `domain-modeling`: used within each decision
 - `prototype`: for the dashboard decision
 - `to-spec`: once every decision is resolved

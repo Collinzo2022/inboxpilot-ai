@@ -43,3 +43,21 @@ _Avoid_: Stage, state
 **Possible match**:
 Two applications that may be the same one, kept separate because the emails don't make it certain.
 _Avoid_: Duplicate
+
+### Accuracy
+
+**Missed application update**:
+An application update that was sorted into any other category.
+_Avoid_: False negative, lost email
+
+**Made-up detail**:
+A detail given for an email that does not state it. A detail the email states differently is wrong, not made up.
+_Avoid_: Hallucination
+
+**Practice set**:
+The made-up emails used freely while improving the tool.
+_Avoid_: Training set, dev set
+
+**Final-test set**:
+The made-up emails kept back to score the tool once the work seems finished.
+_Avoid_: Holdout, validation set

@@ -33,6 +33,7 @@ Agreed while charting (standing constraints, not reopened by tickets):
 - [Job details to extract](issues/05-job-details.md): a short list of details with six statuses; missing details stay blank, and uncertain links between emails are shown as possible matches.
 - [Recruiter follow-up](issues/11-recruiter-follow-up.md): show the recruiter's details, a link to the original email, and a copy button for searching LinkedIn by hand; Collins writes every message.
 - [Choose the AI provider and model](issues/04-choose-ai-provider.md): Claude Haiku 5.5, with GPT-6 Luna as runner-up; send the sender, subject, date and up to about 6,000 characters of text, with links swapped for labels.
+- [Accuracy measurement and target](issues/06-accuracy-target.md): 150 made-up emails, 100 of them kept for a final test; at least 90 sorted correctly, at most 1 of 34 application updates missed, and almost no made-up details.
 
 ## Not yet specified
 
