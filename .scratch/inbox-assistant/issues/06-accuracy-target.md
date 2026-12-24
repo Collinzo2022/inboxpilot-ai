@@ -15,3 +15,5 @@ From "Gmail access facts": the AI Tools Addendum bars using Gmail data for "eval
 From "Category rules": the tie-break order ranks which mistakes hurt most, starting with missed application updates.
 
 From "Job details to extract": also measure extraction, counting made-up details and wrongly linked emails as separate mistakes.
+
+From "Choose the AI provider and model": missing this target is what triggers trying the runner-up model, GPT-6 Luna. Include some emails longer than the 6,000-character limit.

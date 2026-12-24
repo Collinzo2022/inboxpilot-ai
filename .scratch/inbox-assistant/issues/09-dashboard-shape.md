@@ -7,3 +7,9 @@ Blocked by: 03, 05, 11
 ## Question
 
 What should the dashboard show first, and how does Collins move from the overview to one application or email?
+
+## Comments
+
+From "Choose the AI provider and model": emails whose text was cut before reaching the AI are marked "cut short".
+
+From "Recruiter follow-up": show the recruiter's details, a link to the original email, and a button that copies their name and agency. Do not link to LinkedIn.

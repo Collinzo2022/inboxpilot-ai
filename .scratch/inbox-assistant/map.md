@@ -32,6 +32,7 @@ Agreed while charting (standing constraints, not reopened by tickets):
 - [Category rules](issues/03-category-rules.md): one of six categories per email, by main purpose; ties go to the category that would hurt most to miss.
 - [Job details to extract](issues/05-job-details.md): a short list of details with six statuses; missing details stay blank, and uncertain links between emails are shown as possible matches.
 - [Recruiter follow-up](issues/11-recruiter-follow-up.md): show the recruiter's details, a link to the original email, and a copy button for searching LinkedIn by hand; Collins writes every message.
+- [Choose the AI provider and model](issues/04-choose-ai-provider.md): Claude Haiku 5.5, with GPT-6 Luna as runner-up; send the sender, subject, date and up to about 6,000 characters of text, with links swapped for labels.
 
 ## Not yet specified
 

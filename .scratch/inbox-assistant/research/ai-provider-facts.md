@@ -96,7 +96,7 @@ Batch jobs store more. Anthropic keeps batch data for up to 29 days, and you can
 - **Google:** the API is for developers building "for professional or business purposes, not for consumer use", and users must be 18 or over. [Source](https://aistudio.google.com/docs/terms)
 - **OpenAI:** the services agreement covers "businesses and developers". [Source](https://openai.com/policies/services-agreement/)
 
-None of these pages says how a developer's own single-user portfolio tool is treated. That is unverified.
+**Update, 2026-12-24:** Anthropic's help centre says individuals and hobbyists may use the Claude API, under the commercial terms. [Source](https://support.claude.com/en/articles/8987200-can-i-use-the-claude-api-for-individual-use) OpenAI's agreement covers developers but does not expressly address an individual's own tool. Google's position on a single-user tool is still unverified.
 
 ## 4. Prepaid credit and spending limits
 
@@ -184,7 +184,8 @@ Price differences at this volume are under $1 a month for normal use among the c
 - **Gemini free-tier retention** for data used to improve products.
 - **Anthropic human review** for an ordinary account. The conditions quoted come from a page about an audit feature for eligible customers; no general statement for standard API accounts was found.
 - **Which OpenAI accounts** fall under the safety-classifier exception.
-- **Whether a personal single-user tool** counts as "consumer use" under the Anthropic and Google terms.
+- **Whether a personal single-user tool** counts as "consumer use" under the Google terms.
 - **Anthropic spend-limit overshoot,** and whether prepaid balance can go negative there.
 - **Account-specific details:** country availability, local tax, and any higher first purchase. No accounts were created.
-- **Python 3.14 compatibility** of the three SDKs was not checked.
+
+Checked on 2026-12-24: the latest `anthropic`, `openai`, `google-genai` and `pydantic` packages all list Python 3.14 support on [PyPI](https://pypi.org/). They were not installed or run.
